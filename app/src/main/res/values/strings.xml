@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">الرحيق</string>
+    <string name="company_full_name">مجموعة آسيا والزهراء للتجارة العامة والتوكيلات وتسويق الإنتاج</string>
+    <string name="product_brand">منتج الرحيق (N Nectar)</string>
+    <string name="admin_division">الإدارة العامة - عدن - إدارة المحافظات الجنوبية والشرقية</string>
+    <string name="nav_dashboard">الرئيسية</string>
+    <string name="nav_batches">الدفعات</string>
+    <string name="nav_tasks">المهام</string>
+    <string name="nav_reports">التقارير</string>
+    <string name="pdf_admin_note">نسخة إدارية معتمدة - نظام التوزيع الرقمي</string>
+</resources>
